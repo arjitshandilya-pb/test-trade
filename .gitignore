@@ -1,0 +1,26 @@
+# Byte-compiled / Python virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Secrets & local environment config (set GEMINI_API_KEY in Render Env Vars)
+.env
+config.json
+
+# Runtime state, databases, logs, and market data archives
+paper_trading.db*
+7day_state.json
+data/
+logs/
+*.parquet
+*.log
+
+# OS / Editor / Agent temporary files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.agents/

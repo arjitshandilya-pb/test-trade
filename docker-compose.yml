@@ -1,0 +1,20 @@
+services:
+  trading-bot:
+    build: .
+    container_name: nse_7day_trading_bot
+    restart: unless-stopped
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./paper_trading.db:/app/paper_trading.db
+      - ./trading_config.json:/app/trading_config.json
+      - ./7day_state.json:/app/7day_state.json
+      - ./config.json:/app/config.json:ro
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - TZ=Asia/Kolkata
+      - PYTHONUNBUFFERED=1

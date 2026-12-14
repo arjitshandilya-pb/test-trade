@@ -1,0 +1,10 @@
+{
+  "STRATEGY_NOTEBOOK_ID": "a6e9a52c-6e07-4bde-8048-5f01fb473c85",
+  "STRATEGY_NOTEBOOK_TITLE": "NSE Options 7-Day Bot",
+  "NOTEBOOKLM_CLI_PATH": "nlm",
+  "QUERY_TIMEOUT_SECONDS": 45,
+  "FALLBACK_ENABLED": true,
+  "GEMINI_API_KEY": "",
+  "AI_MODEL": "gemini-3.5-flash",
+  "FAST_AI_MODEL": "gemini-3.5-flash-lite"
+}

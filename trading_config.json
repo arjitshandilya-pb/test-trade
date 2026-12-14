@@ -1,0 +1,40 @@
+{
+  "virtual_capital": 30000.0,
+  "max_capital_per_trade_pct": 20.0,
+  "max_daily_drawdown_pct": 2.0,
+  "max_daily_drawdown_amount": 600.0,
+  "max_trades_per_day": 2,
+  "reentry_cooldown_minutes": 45,
+  "lot_size_multiplier": 1,
+  "min_edge_to_friction_ratio": 4.0,
+  "min_pattern_win_rate_pct": 65.0,
+  "min_smc_score": 3,
+  "min_rr_ratio": 2.0,
+  "atr_sl_multiplier": 1.5,
+  "atr_target_multiplier": 3.5,
+  "trading_mode": "CONSERVATIVE",
+  "allowed_symbols": [
+    "NIFTY",
+    "BANKNIFTY"
+  ],
+  "entry_start_time": "09:30",
+  "entry_cutoff_time": "14:00",
+  "squareoff_time": "15:15",
+  "brokerage_per_order": 20.0,
+  "slippage_pct": 0.05,
+  "data_quality": {
+    "outlier_range_multiplier": 5.0,
+    "min_volume_guard": 100,
+    "stale_data_minutes": 30,
+    "nse_spot_cross_validate": true
+  },
+  "ai_reasoning": {
+    "model": "gemini-3.5-flash",
+    "fast_model": "gemini-3.5-flash-lite",
+    "fallback_model": "gemini-3.1-flash-lite",
+    "thinking_budget": 4096,
+    "thinking_level": "high",
+    "temperature": 0.2,
+    "deep_reasoning_gate_enabled": true
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "mcpServers": {
+    "paper-broker": {
+      "transport": "stdio",
+      "command": "python",
+      "args": ["paper_broker_mcp.py"],
+      "cwd": ".",
+      "description": "Virtual NSE paper broker with 5L capital, SQLite backend"
+    },
+    "nse-official-market": {
+      "transport": "streamable-http",
+      "url": "https://mcp.nseindia.in/cmmkt/mcp",
+      "description": "Official NSE MCP – market status, breadth, circuit breakers",
+      "note": "May require NSE institutional access; fall back to nse-options-tool"
+    },
+    "nse-official-bhavcopy": {
+      "transport": "streamable-http",
+      "url": "https://mcp.nseindia.in/bhavcopy/mcp",
+      "description": "Official NSE Bhavcopy MCP – EOD prices, delivery data",
+      "note": "May require NSE institutional access; fall back to NSE public API"
+    },
+    "notebooklm-mcp": {
+      "transport": "stdio",
+      "command": "notebooklm-mcp",
+      "args": [],
+      "description": "NotebookLM MCP Server - Strategy Rulebook & Post-Market Audit Vault",
+      "notebookId": "a6e9a52c-6e07-4bde-8048-5f01fb473c85"
+    }
+  },
+  "localModules": {
+    "nse-options-tool": {
+      "module": "nse_options_tool",
+      "description": "Built-in NSE option chain module using curl_cffi – live chain, Greeks, PCR, Max Pain, IV",
+      "functions": [
+        "fetch_option_chain",
+        "fetch_spot_price",
+        "fetch_market_status",
+        "analyze_option_chain",
+        "get_strategy_suggestion",
+        "implied_vol",
+        "bs_greeks"
+      ]
+    }
+  },
+  "settings": {
+    "timeout_seconds": 30,
+    "retry_on_error": true,
+    "max_retries": 3
+  }
+}
+

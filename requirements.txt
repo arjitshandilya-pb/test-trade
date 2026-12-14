@@ -1,0 +1,14 @@
+# Core Dependencies for 7-Day Autonomous Options Paper-Trading Bot
+fastmcp>=0.4.0
+mcp>=1.0.0
+yfinance>=1.8.0
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+curl_cffi>=0.7.0
+streamlit>=1.35.0
+requests>=2.31.0
+pyarrow>=14.0.0
+google-genai>=3.6.0
+tzdata
+

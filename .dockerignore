@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.git/
+.gitignore
+*.log
+logs/
+data/
+paper_trading.db*
+config.json
+.env
